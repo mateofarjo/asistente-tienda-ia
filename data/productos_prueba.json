@@ -1,0 +1,14 @@
+[
+  {"slug": "vestido-lino-negro", "nombre": "Vestido de lino negro", "categoria": "Vestidos", "precio": 48000, "en_sale": false,
+   "variantes": [{"talle": "S", "color": "Negro", "stock": 2}, {"talle": "M", "color": "Negro", "stock": 0}, {"talle": "L", "color": "Negro", "stock": 1}]},
+  {"slug": "jean-recto-celeste", "nombre": "Jean recto celeste", "categoria": "Jeans", "precio": 62000, "en_sale": true,
+   "variantes": [{"talle": "36", "color": "Celeste", "stock": 3}, {"talle": "38", "color": "Celeste", "stock": 4}, {"talle": "40", "color": "Celeste", "stock": 0}]},
+  {"slug": "remera-basica-blanca", "nombre": "Remera básica blanca", "categoria": "Remeras", "precio": 18000, "en_sale": false,
+   "variantes": [{"talle": "S", "color": "Blanco", "stock": 10}, {"talle": "M", "color": "Blanco", "stock": 6}, {"talle": "M", "color": "Negro", "stock": 2}]},
+  {"slug": "top-encaje-bordo", "nombre": "Top de encaje bordó", "categoria": "Tops", "precio": 26000, "en_sale": true,
+   "variantes": [{"talle": "S", "color": "Bordó", "stock": 1}, {"talle": "M", "color": "Bordó", "stock": 0}]},
+  {"slug": "campera-cuero-eco", "nombre": "Campera de cuero ecológico", "categoria": "Abrigos", "precio": 95000, "en_sale": false,
+   "variantes": [{"talle": "M", "color": "Negro", "stock": 1}, {"talle": "L", "color": "Negro", "stock": 2}]},
+  {"slug": "bermuda-jean-gris", "nombre": "Bermuda de jean gris", "categoria": "Jeans", "precio": 39000, "en_sale": true,
+   "variantes": [{"talle": "38", "color": "Gris", "stock": 2}, {"talle": "40", "color": "Gris", "stock": 1}]}
+]
